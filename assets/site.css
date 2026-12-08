@@ -303,3 +303,6 @@ html{zoom:.9}
 .mmvp-chart+.section-intro{margin:48px auto 24px}
 .interpret-case{margin:0 auto}
 .interpret-body p{max-width:800px}
+#bibtex .reader{min-width:0}
+.bibtex{display:block;width:100%;max-width:100%;min-width:0;margin:20px 0 0;padding:18px 20px;overflow-x:auto;background:white;border:1px solid var(--line);border-radius:12px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.55;color:var(--ink);white-space:pre}
+.bibtex code{font:inherit}
